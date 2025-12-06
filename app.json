@@ -1,15 +1,19 @@
 {
   "expo": {
-    "name": "VideoHub",
-    "slug": "VideoHub",
+    "name": "test",
+    "slug": "test",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "videohub",
+    "scheme": "test",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.jubayerfahim.test",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +23,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.jubayerfahim.test"
     },
     "web": {
       "output": "static",
@@ -38,8 +43,25 @@
             "backgroundColor": "#000000"
           }
         }
+      ],
+      [
+        "expo-av",
+        {
+          "supportsBackgroundPlayback": true,
+          "supportsPictureInPicture": true
+        }
       ]
     ],
+    "extra": {
+      "admob": {
+        "android_app_id": "ca-app-pub-9467548631398161~3969294501",
+        "ios_app_id": "ca-app-pub-3940256099942544~1458002511"
+      },
+      "router": {},
+      "eas": {
+        "projectId": "c0ab1735-9d4f-4d48-9aa5-83281f1e2bfa"
+      }
+    },
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true

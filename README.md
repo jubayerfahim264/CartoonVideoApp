@@ -16,6 +16,20 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npx expo start
    ```
 
+### New: Video Player App
+
+This project was converted to a video player demo. It uses `expo-av` for playback and a custom `VideoPlayer` component with play/pause, seek, and fullscreen controls. The main screen (`app/(tabs)/index.tsx`) shows a sample playlist with remote demo videos.
+
+Run the app on web (quick) or create a development client to test native fullscreen on device:
+
+```powershell
+npm run web
+# or for native dev client builds (requires EAS):
+eas build --profile development --platform all
+```
+
+Replace sample video URLs with your own remote URLs or add local assets under `assets/` and point the `SAMPLE_VIDEOS` array to them.
+
 In the output, you'll find options to open the app in a
 
 - [development build](https://docs.expo.dev/develop/development-builds/introduction/)
